@@ -12,7 +12,7 @@
 <div align="center">
 
 <!-- ============ EN-TÊTE ANIMÉ ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=VOTRE%20NOM&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=D%C3%A9veloppeur%20Backend%20Java%20%7C%20Concepteur%20de%20solutions%20num%C3%A9riques&descSize=18&descAlignY=58" width="100%" alt="En-tête animé"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Sidy Babaly%20Sow&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=D%C3%A9veloppeur%20Backend%20Java%20%7C%20Concepteur%20de%20solutions%20num%C3%A9riques&descSize=18&descAlignY=58" width="100%" alt="En-tête animé"/>
 
 <!-- ============ TEXTE QUI SE TAPE ============ -->
 <a href="https://github.com/DarkSyntax-Lab">
